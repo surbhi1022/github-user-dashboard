@@ -1,0 +1,149 @@
+.root {
+  display: flex;
+  min-height: 100vh;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  border-right: 1px solid #21262d;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 2px solid #30363d;
+  margin-bottom: 0.5rem;
+}
+
+.avatarSkeleton {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #21262d;
+  animation: pulse 1.4s infinite;
+  margin-bottom: 0.5rem;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #e6edf3;
+  margin: 0;
+}
+
+.login {
+  font-size: 0.85rem;
+  color: #8b949e;
+  margin: 0;
+}
+
+.bio {
+  font-size: 0.82rem;
+  color: #8b949e;
+  line-height: 1.5;
+  margin-top: 0.5rem;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  padding-top: 1rem;
+  border-top: 1px solid #21262d;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.statVal {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 0.5rem;
+}
+
+.link {
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: #8b949e;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.1s, color 0.1s;
+}
+
+.link:hover {
+  background: #161b22;
+  color: #e6edf3;
+}
+
+.link.active {
+  background: #161b22;
+  color: #58a6ff;
+  font-weight: 500;
+}
+
+.changeUser {
+  margin-top: auto;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  color: #484f58;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.1s;
+}
+
+.changeUser:hover {
+  color: #8b949e;
+}
+
+.main {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  overflow-y: auto;
+}
+
+.error {
+  padding: 1.5rem;
+  background: #2d1215;
+  border: 1px solid #f8514940;
+  border-radius: 8px;
+  color: #f85149;
+  font-size: 0.9rem;
+}
