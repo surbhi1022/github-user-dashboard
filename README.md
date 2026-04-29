@@ -2,6 +2,8 @@
 
 A senior-level React dashboard that pulls live data from the GitHub public API and displays analytics across three views: Overview, Repositories, and Activity.
 
+![Github Analytics](./screenshot.png)
+
 ## Tech stack
 
 | Tool | Why it's here |
